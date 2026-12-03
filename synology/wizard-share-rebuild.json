@@ -4,9 +4,9 @@
   "version": "0.1.13-0001",
   "upstream": "0.1.13",
   "upstreamCommit": "bc0f04da94f64b5e487c598761a43b4cf06b2ac9",
-  "cli": "0.54.17",
-  "sdk": "0.53.26",
-  "sdkChanged": false,
+  "cli": "0.54.18",
+  "sdk": "0.53.72",
+  "sdkChanged": true,
   "sdkUiDependencyChanged": false,
   "templates": "0.44.2",
   "goToolchain": "go1.26.10",
@@ -17,13 +17,13 @@
   "artifacts": [
     {
       "name": "T3Code-0.1.13-0001-x86_64.spk",
-      "sha256": "1f8e78176549d98258d846251c815ce676e25defece9f3c54e414625f6b93c14",
-      "size": 31228416
+      "sha256": "2bee3ee8128d0a9a6478f21710fb4b9bd89449ebfa48e0c256c77cdccb2f0143",
+      "size": 31410176
     },
     {
       "name": "T3Code-0.1.13-0001-aarch64.spk",
-      "sha256": "6e0b77acb2286b0384179bcb73977f5a4346b9f73f5ee1830972c9c9a147f5e4",
-      "size": 28498944
+      "sha256": "374199643483713a9e275f7e2d24e1eb0298422c9a3c9b092e6a6de362d594ea",
+      "size": 28662272
     }
   ],
   "fix": "The legacy shared-folder selector displays folder names and explains empty or failed lists on DSM versions before 7.2.2",
@@ -34,7 +34,8 @@
       "x86_64": "sha256:216b8c34b14b0b22e5efaa0e83841733be9fa8510904565cac50741e759a100b",
       "aarch64": "sha256:8984cffe545a398c4969aae2a9f892e026e247a10dca625a3d124b14903050ce"
     },
-    "upstreamLinuxArchiveChecksums": "passed"
+    "upstreamLinuxArchiveChecksums": "passed",
+    "reuse": "The same digest-pinned, previously published upstream runtime was used for this toolchain rebuild."
   },
   "validation": {
     "check": "passed with no warnings",
@@ -42,13 +43,15 @@
       "status": "passed",
       "method": "Existing offline build using digest-verified OCI image proofs",
       "warnings": [],
-      "directRegistryBuild": "Direct GHCR access from the build host returned HTTP 403"
+      "directRegistryBuild": "The existing OCI proof build avoids the build host\u2019s direct GHCR HTTP 403."
     },
     "inspect": {
       "passed": true,
       "findings": [],
       "dsmOk": true,
-      "matchingArchitectureBaselines": true
+      "matchingArchitectureBaselines": true,
+      "baselineVersion": "0.1.10-0002",
+      "resourceRemovals": 0
     },
     "tests": {
       "versionValidation": "passed for build reset and same-version increment",
@@ -74,19 +77,15 @@
       "ctl": "absent from manifest"
     },
     "nasInstall": {
-      "status": "blocked",
+      "status": "in progress",
       "scope": "Fresh install, running status and administrator app open on one device",
-      "fixture": "A dedicated empty shared folder was created and read back. It was retained for a later smoke run.",
-      "installSubmitted": false,
-      "evidence": "The CLI install plan timed out. The browser timed out waiting for the DSM desktop. The native package install workflow failed during its admin and share preflight with CTL_NETWORK.",
-      "installStartOpen": "Pending",
+      "fixture": "The existing dedicated test share is reserved for the rebuilt candidate.",
       "legacyDsmHardware": "Unverified"
     }
   },
   "approvalRetention": {
     "status": "unknown",
-    "cliReport": "required / review-required",
-    "evidence": "The CLI reports four registrations removed. Both conf/resource and conf/privilege are byte-identical to the matching baseline on each architecture.",
-    "identicalArtifactReproduction": "CLI 0.54.17 reports the same four removals when the x86_64 SPK is compared with itself."
+    "cliReport": "unknown / unknown",
+    "evidence": "CLI 0.54.18 reports no resource removals against the released matching-architecture SPKs. Both conf/resource and conf/privilege are byte-identical on both architectures. Approval retention requires an executor inventory."
   }
 }
