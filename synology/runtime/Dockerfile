@@ -25,9 +25,9 @@ RUN apt-get update \
 # package version alone decides the server version and startup needs no network.
 # The "release" context holds t3-<version>-linux-<arch>.tar.gz from upstream's
 # GitHub release; the SHA-256 pins are upstream's SHA256SUMS lines.
-ARG T3_VERSION=0.1.10
-ARG T3_SHA256_X64=9bea9d36a217299a0af880e8c347b536ed6a9a2f5bf328a695d174d63628c5e8
-ARG T3_SHA256_ARM64=5ffbd224f53d0f827279825347a7ebf5a7ac98ad5c1347d47409f30aa2a1e425
+ARG T3_VERSION=0.1.13
+ARG T3_SHA256_X64=64e0f8446d3f618b157d4e5a0a6808ab3c8bf1a1b3e44eab3100e554be05e5d7
+ARG T3_SHA256_ARM64=c553c17db07030d032808989427db5022bf04027ebcec2218c69fb1a5fa1377f
 ARG TARGETARCH
 RUN --mount=type=bind,from=release,target=/release set -eu; \
     case "$TARGETARCH" in \

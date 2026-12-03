@@ -1,11 +1,11 @@
 {
-  "en": "0.1.10-0002\n\n- Update to upstream T3 Code 0.1.10: reply to responses, custom themes, native thread resume",
-  "zh-TW": "0.1.10-0002\n\n- 更新至上游 T3 Code 0.1.10：回覆回應、自訂佈景主題、原生恢復對話",
-  "zh-CN": "0.1.10-0002\n\n- 更新至上游 T3 Code 0.1.10：回复响应、自定义主题、原生恢复对话",
-  "ja": "0.1.10-0002\n\n- 上流の T3 Code 0.1.10 に更新：返信への返信、カスタムテーマ、ネイティブなスレッド再開",
-  "ko": "0.1.10-0002\n\n- 업스트림 T3 Code 0.1.10으로 업데이트: 응답에 답장, 사용자 지정 테마, 기본 스레드 재개",
-  "de": "0.1.10-0002\n\n- Update auf Upstream T3 Code 0.1.10: Auf Antworten antworten, eigene Designs, native Wiederaufnahme von Threads",
-  "fr": "0.1.10-0002\n\n- Mise à jour vers T3 Code 0.1.10 en amont : répondre aux réponses, thèmes personnalisés, reprise native des fils",
-  "es": "0.1.10-0002\n\n- Actualización a T3 Code 0.1.10 de upstream: responder a respuestas, temas personalizados, reanudación nativa de hilos",
-  "it": "0.1.10-0002\n\n- Aggiornamento a T3 Code 0.1.10 upstream: rispondere alle risposte, temi personalizzati, ripresa nativa dei thread"
+  "en": "0.1.13-0001\n\n- Fix the shared-folder selector in the install wizard on DSM versions before 7.2.2 and update T3 Code to 0.1.13 with workflow runs linked to issues and pull requests and support for GBK and GB18030 text files\n\n0.1.10-0002\n\n- Update to upstream T3 Code 0.1.10: reply to responses, custom themes, native thread resume",
+  "zh-TW": "0.1.13-0001\n\n- 修正 DSM 7.2.2 之前版本的安裝精靈無法選擇共用資料夾的問題，並將 T3 Code 更新至 0.1.13，可將工作流程執行記錄連結至議題與提取要求，並支援 GBK 與 GB18030 文字檔\n\n0.1.10-0002\n\n- 更新至上游 T3 Code 0.1.10：回覆回應、自訂佈景主題、原生恢復對話",
+  "zh-CN": "0.1.13-0001\n\n- 修复 DSM 7.2.2 之前版本的安装向导无法选择共享文件夹的问题，并将 T3 Code 更新至 0.1.13，支持将工作流运行记录关联到议题和拉取请求，以及打开 GBK 和 GB18030 文本文件\n\n0.1.10-0002\n\n- 更新至上游 T3 Code 0.1.10：回复响应、自定义主题、原生恢复对话",
+  "ja": "0.1.13-0001\n\n- DSM 7.2.2 より前のインストールウィザードで共有フォルダを選択できない問題を修正し、T3 Code を 0.1.13 に更新して、ワークフローの実行を Issue やプルリクエストに紐付けられるようにし、GBK と GB18030 のテキストファイルに対応\n\n0.1.10-0002\n\n- 上流の T3 Code 0.1.10 に更新：返信への返信、カスタムテーマ、ネイティブなスレッド再開",
+  "ko": "0.1.13-0001\n\n- DSM 7.2.2 이전 버전의 설치 마법사에서 공유 폴더를 선택할 수 없는 문제를 수정하고, T3 Code를 0.1.13으로 업데이트해 워크플로 실행을 이슈 및 풀 리퀘스트에 연결하고 GBK 및 GB18030 텍스트 파일을 열 수 있도록 개선\n\n0.1.10-0002\n\n- 업스트림 T3 Code 0.1.10으로 업데이트: 응답에 답장, 사용자 지정 테마, 기본 스레드 재개",
+  "de": "0.1.13-0001\n\n- Behebt die Auswahl freigegebener Ordner im Installationsassistenten für DSM vor 7.2.2 und aktualisiert T3 Code auf 0.1.13 mit Workflow-Ausführungen, die mit Issues und Pull Requests verknüpft werden können, und Unterstützung für GBK- und GB18030-Textdateien\n\n0.1.10-0002\n\n- Update auf Upstream T3 Code 0.1.10: Auf Antworten antworten, eigene Designs, native Wiederaufnahme von Threads",
+  "fr": "0.1.13-0001\n\n- Corrige la sélection des dossiers partagés dans l’assistant d’installation des versions de DSM antérieures à 7.2.2 et met à jour T3 Code vers la version 0.1.13, qui permet de lier les exécutions de workflows aux tickets et aux demandes de fusion et de lire les fichiers texte GBK et GB18030\n\n0.1.10-0002\n\n- Mise à jour vers T3 Code 0.1.10 en amont : répondre aux réponses, thèmes personnalisés, reprise native des fils",
+  "es": "0.1.13-0001\n\n- Corrige la selección de carpetas compartidas en el asistente de instalación de versiones de DSM anteriores a la 7.2.2 y actualiza T3 Code a la versión 0.1.13, que permite vincular ejecuciones de flujos de trabajo a incidencias y solicitudes de incorporación y abrir archivos de texto GBK y GB18030\n\n0.1.10-0002\n\n- Actualización a T3 Code 0.1.10 de upstream: responder a respuestas, temas personalizados, reanudación nativa de hilos",
+  "it": "0.1.13-0001\n\n- Corregge la selezione delle cartelle condivise nella procedura guidata di installazione delle versioni di DSM precedenti alla 7.2.2 e aggiorna T3 Code alla versione 0.1.13, che consente di collegare le esecuzioni dei flussi di lavoro alle issue e alle pull request e di aprire file di testo GBK e GB18030\n\n0.1.10-0002\n\n- Aggiornamento a T3 Code 0.1.10 upstream: rispondere alle risposte, temi personalizzati, ripresa nativa dei thread"
 }

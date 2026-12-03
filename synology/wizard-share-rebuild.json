@@ -1,0 +1,86 @@
+{
+  "package": "T3Code",
+  "previousVersion": "0.1.10-0002",
+  "version": "0.1.13-0001",
+  "upstream": "0.1.13",
+  "upstreamCommit": "bc0f04da94f64b5e487c598761a43b4cf06b2ac9",
+  "cli": "0.54.17",
+  "sdk": "0.53.26",
+  "sdkChanged": false,
+  "uiChanged": false,
+  "templates": "0.44.2",
+  "goToolchain": "go1.26.10",
+  "architectures": [
+    "x86_64",
+    "aarch64"
+  ],
+  "artifacts": [
+    {
+      "name": "T3Code-0.1.13-0001-x86_64.spk",
+      "sha256": "1f8e78176549d98258d846251c815ce676e25defece9f3c54e414625f6b93c14",
+      "size": 31228416
+    },
+    {
+      "name": "T3Code-0.1.13-0001-aarch64.spk",
+      "sha256": "6e0b77acb2286b0384179bcb73977f5a4346b9f73f5ee1830972c9c9a147f5e4",
+      "size": 28498944
+    }
+  ],
+  "fix": "The legacy shared-folder selector displays folder names and explains empty or failed lists on DSM versions before 7.2.2",
+  "runtime": {
+    "image": "ghcr.io/synopackageland/syno-pkg-land-t3code-runtime:0.1.13-0001@sha256:e558b9cac7543bbdb2b57eaacaad9bfabeb634cb5a62f451a166c1fdae3c6226",
+    "anonymousRegistryDigestVerified": true,
+    "platformManifests": {
+      "x86_64": "sha256:216b8c34b14b0b22e5efaa0e83841733be9fa8510904565cac50741e759a100b",
+      "aarch64": "sha256:8984cffe545a398c4969aae2a9f892e026e247a10dca625a3d124b14903050ce"
+    },
+    "upstreamLinuxArchiveChecksums": "passed"
+  },
+  "validation": {
+    "check": "passed with no warnings",
+    "build": {
+      "status": "passed",
+      "method": "Existing offline build using digest-verified OCI image proofs",
+      "warnings": [],
+      "directRegistryBuild": "Direct GHCR access from the build host returned HTTP 403"
+    },
+    "inspect": {
+      "passed": true,
+      "findings": [],
+      "dsmOk": true,
+      "matchingArchitectureBaselines": true
+    },
+    "tests": {
+      "versionValidation": "passed for build reset and same-version increment",
+      "gatewayHelper": "go test, go build and go vet passed",
+      "legacyWizard": "18 generated install wizard variants passed simulated Ext field initialization",
+      "modernWizard": "version gate and native renderer found in all 18 generated variants",
+      "catalogRelease": "9 locale entries match the changelog"
+    },
+    "publicScan": {
+      "status": "passed",
+      "scope": [
+        "synology/",
+        "decoded SPK members",
+        "catalog release notes"
+      ],
+      "externalDenylist": true,
+      "npmRegistry": "https://registry.npmjs.org/"
+    },
+    "routeReview": {
+      "launch": "new-page",
+      "healthPath": "/.well-known/t3/environment",
+      "healthStatus": 200,
+      "ctl": "absent from manifest"
+    },
+    "nasInstall": {
+      "status": "pending",
+      "scope": "Fresh install, running status and administrator app open on one device"
+    }
+  },
+  "approvalRetention": {
+    "status": "unknown",
+    "cliReport": "required / review-required",
+    "evidence": "The CLI reports four registrations removed. Both conf/resource and conf/privilege are byte-identical to the matching baseline on each architecture."
+  }
+}
