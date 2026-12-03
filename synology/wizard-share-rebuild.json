@@ -77,10 +77,16 @@
       "ctl": "absent from manifest"
     },
     "nasInstall": {
-      "status": "in progress",
+      "status": "failed",
       "scope": "Fresh install, running status and administrator app open on one device",
-      "fixture": "The existing dedicated test share is reserved for the rebuilt candidate.",
-      "legacyDsmHardware": "Unverified"
+      "artifact": "T3Code-0.1.13-0001-x86_64.spk",
+      "fixture": "The dedicated test share was verified before and after the install attempt.",
+      "installSubmitted": true,
+      "evidence": "DSM accepted the SPK upload. The install request timed out on the client. Subsequent per-package reads reported version 0.1.13-0001 installing, then broken with DSM status code 150 (failed to complete installation). DSM returned no resource-worker message.",
+      "start": "Unverified",
+      "administratorOpen": "Unverified",
+      "legacyDsmHardware": "Unverified",
+      "cleanup": "Data-preserving uninstall was submitted. A per-package read returned DSM 4545 (package unavailable), and a separate read confirmed the dedicated shared folder remains."
     }
   },
   "approvalRetention": {
