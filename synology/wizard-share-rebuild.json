@@ -7,7 +7,7 @@
   "cli": "0.54.17",
   "sdk": "0.53.26",
   "sdkChanged": false,
-  "uiChanged": false,
+  "sdkUiDependencyChanged": false,
   "templates": "0.44.2",
   "goToolchain": "go1.26.10",
   "architectures": [
@@ -74,13 +74,19 @@
       "ctl": "absent from manifest"
     },
     "nasInstall": {
-      "status": "pending",
-      "scope": "Fresh install, running status and administrator app open on one device"
+      "status": "blocked",
+      "scope": "Fresh install, running status and administrator app open on one device",
+      "fixture": "A dedicated empty shared folder was created and read back. It was retained for a later smoke run.",
+      "installSubmitted": false,
+      "evidence": "The CLI install plan timed out. The browser timed out waiting for the DSM desktop. The native package install workflow failed during its admin and share preflight with CTL_NETWORK.",
+      "installStartOpen": "Pending",
+      "legacyDsmHardware": "Unverified"
     }
   },
   "approvalRetention": {
     "status": "unknown",
     "cliReport": "required / review-required",
-    "evidence": "The CLI reports four registrations removed. Both conf/resource and conf/privilege are byte-identical to the matching baseline on each architecture."
+    "evidence": "The CLI reports four registrations removed. Both conf/resource and conf/privilege are byte-identical to the matching baseline on each architecture.",
+    "identicalArtifactReproduction": "CLI 0.54.17 reports the same four removals when the x86_64 SPK is compared with itself."
   }
 }
